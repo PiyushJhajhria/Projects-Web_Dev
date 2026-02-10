@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 10px;
+    gap: 10vw;
+    background-color: rgb(231, 133, 42);
+}
+
+nav a[aria-current='page'] {
+  color: #000;
+  background-color: #d4d4d4;
+}
+
+nav a {
+    display: block;
+    padding: 5px 4px;
+    margin: 10px;
+    min-width: 150px;
+    border-radius: 4px;
+    text-align: center;
+    text-decoration: none;
+    color: #212121;
+    background-color: whitesmoke;
+}
+main{
+    padding: 10px;
+}
+h1{
+    font-size: 25px;
+}
+.projects{
+     display: flex;
+    flex-direction: column;
+}
+.project-link{
+    box-sizing: border-box;
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+    margin: 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #212121;
+}
